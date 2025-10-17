@@ -85,7 +85,12 @@ export default tseslint.config(
       'no-use-before-define': 'off',
     },
   },
-
+  {
+    files: ['src/index.ts'],
+    rules: {
+      'no-console': 'off',
+    },
+  },
   {
     files: ['*.js'],
     rules: {

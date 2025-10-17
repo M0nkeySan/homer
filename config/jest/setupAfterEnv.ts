@@ -28,7 +28,6 @@ jest.mock('@slack/web-api', () => {
     },
   };
 });
-jest.mock('dd-trace', () => ({}));
 jest.mock('sequelize');
 
 // ⚠️ The pino logger is not compatible with Jest, please use the console

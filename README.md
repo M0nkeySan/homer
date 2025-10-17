@@ -245,6 +245,12 @@ Create a `.env` file containing the following variables:
 
   Maximum number of channels allowed before skipping notifications. If the number of channels linked to a project exceeds this threshold, no notifications will be sent. Default value is `3`.
 
+- `DATADOG_ENABLED`
+
+  Enable application performance monitoring (APM) using [Datadog](https://www.datadoghq.com/).
+
+  You need to **Install the `dd-trace` package** as a dependency in your own project deployment.
+
 If you want Homer to connect to an **external PostgreSQL database**, you can set
 the following variables:
 
